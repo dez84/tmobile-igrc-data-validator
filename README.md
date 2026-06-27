@@ -106,4 +106,6 @@ Bash
 streamlit run dashboard.py
 Access the interface:
 
-Open your browser and navigate to http://localhost:8501 to view live telemetry reporting, framework distribution charts, and the consolidated control registry. 
+Open your browser and navigate to http://localhost:8501 to view live telemetry reporting, framework distribution charts, and the consolidated control registry.
+[iGRC Compliance Dashboard.pdf](https://github.com/user-attachments/files/29400265/iGRC.Compliance.Dashboard.pdf)
+
