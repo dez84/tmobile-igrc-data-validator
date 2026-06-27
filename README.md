@@ -87,3 +87,23 @@ Plaintext
 Financial Reporting                  Low                         1
        Data Privacy                 High                         1
      Access Control               Medium                         1
+
+    Markdown
+---
+
+## 📊 Executive Reporting Dashboard
+
+This project includes a local analytical data application built with **Streamlit**. It queries the validated relational `igrc_compliance.db` DuckDB instance to deliver real-time enterprise metrics, data quality scores, and control tracking.
+
+### How to Run the Dashboard
+
+1. **Activate your environment and install dependencies:**
+   ```bash
+   pip install streamlit pandas duckdb
+Launch the web application:
+
+Bash
+streamlit run dashboard.py
+Access the interface:
+
+Open your browser and navigate to http://localhost:8501 to view live telemetry reporting, framework distribution charts, and the consolidated control registry. 
